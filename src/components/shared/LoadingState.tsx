@@ -5,9 +5,10 @@ interface LoadingStateProps {
   type?: "spinner" | "skeleton";
   rows?: number;
   className?: string;
+  message?: string;
 }
 
-export const LoadingState = ({ type = "spinner", rows = 5, className }: LoadingStateProps) => {
+export const LoadingState = ({ type = "spinner", rows = 5, className, message }: LoadingStateProps) => {
   if (type === "skeleton") {
     return (
       <div className={cn("space-y-3 animate-pulse", className)}>
@@ -20,10 +21,11 @@ export const LoadingState = ({ type = "spinner", rows = 5, className }: LoadingS
   }
 
   return (
-    <div className={cn("flex items-center justify-center py-12", className)}>
+    <div className={cn("flex flex-col items-center justify-center py-12 gap-3", className)}>
       <div className="relative">
         <div className="h-12 w-12 rounded-full border-4 border-[#E5E5E3] border-t-[#1A1A1A] animate-spin" />
       </div>
+      {message && <p className="text-sm text-[#737373]">{message}</p>}
     </div>
   );
 };
