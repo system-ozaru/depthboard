@@ -24,10 +24,7 @@ export const LayoutWrapper = ({ children }: LayoutWrapperProps) => {
         {/* Simple header with logo */}
         <header className="fixed top-0 left-0 right-0 z-50 flex items-center justify-between px-6 py-4 bg-[#FAFAF8]">
           <div className="flex items-center gap-3 font-bold text-xl text-[#1A1A1A]">
-            <div className="h-9 w-9 bg-[#1A1A1A] rounded-xl flex items-center justify-center">
-              <span className="text-white font-bold">G</span>
-            </div>
-            <span className="tracking-tight">Growlark</span>
+            <img src="/logo-full.png" alt="Growlark" className="h-7 w-auto" />
           </div>
           
           {/* User avatar placeholder */}
@@ -52,6 +49,7 @@ export const LayoutWrapper = ({ children }: LayoutWrapperProps) => {
     </div>
   );
 };
+
 
 
 

@@ -57,10 +57,7 @@ export const Sidebar = ({ className }: SidebarProps) => {
       {/* Logo Area */}
       <div className="flex items-center h-16 px-4 border-b border-[#E5E5E3]">
         <div className="flex items-center gap-3 font-bold text-xl text-[#1A1A1A]">
-          <div className="h-9 w-9 bg-[#1A1A1A] rounded-xl flex items-center justify-center">
-            <span className="text-white font-bold">G</span>
-          </div>
-          {!collapsed && <span className="tracking-tight">Growlark</span>}
+          {!collapsed && <img src="/logo-full.png" alt="Growlark" className="h-7 w-auto" />}
         </div>
       </div>
 
@@ -132,7 +129,7 @@ export const Sidebar = ({ className }: SidebarProps) => {
         
         <div className="pt-4 mt-2 border-t border-[#E5E5E3]">
           <div className="flex items-center gap-3 px-2">
-            <div className="h-9 w-9 rounded-full bg-gradient-to-br from-[#A3A3A3] to-[#737373]" />
+            <img src="/logo-icon.png" alt="User" className="h-9 w-9 rounded-full" />
             {!collapsed && (
               <div className="flex-1 overflow-hidden">
                 <p className="text-sm font-medium text-[#1A1A1A] truncate">Charles</p>
