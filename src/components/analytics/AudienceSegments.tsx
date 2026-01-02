@@ -143,7 +143,7 @@ const CountryBarChart = () => {
                 borderRadius: "12px",
                 boxShadow: "0 4px 12px rgba(0,0,0,0.08)",
               }}
-              formatter={(value: number) => [`${value}%`, "Audience"]}
+              formatter={(value) => [`${value ?? 0}%`, "Audience"]}
             />
             <Bar dataKey="value" fill="#16A34A" radius={[0, 4, 4, 0]} barSize={16} />
           </BarChart>
@@ -170,7 +170,7 @@ const ActiveHoursChart = () => {
                 borderRadius: "12px",
                 boxShadow: "0 4px 12px rgba(0,0,0,0.08)",
               }}
-              formatter={(value: number) => [`${value}%`, "Active Users"]}
+              formatter={(value) => [`${value ?? 0}%`, "Active Users"]}
             />
             <Bar dataKey="users" fill="#8B5CF6" radius={[4, 4, 0, 0]} barSize={24} />
           </BarChart>

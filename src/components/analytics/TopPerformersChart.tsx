@@ -81,7 +81,7 @@ export const TopPerformersChart = ({ accounts }: TopPerformersChartProps) => {
                 borderRadius: "12px",
                 boxShadow: "0 4px 12px rgba(0,0,0,0.08)",
               }}
-              formatter={(value: number) => [formatNumber(value), "Views"]}
+              formatter={(value) => [formatNumber(value as number), "Views"]}
               labelFormatter={(label) => `@${label}`}
             />
             <Bar dataKey="views" radius={[0, 8, 8, 0]} barSize={24}>

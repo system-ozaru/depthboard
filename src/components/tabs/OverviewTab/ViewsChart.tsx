@@ -187,7 +187,7 @@ export const ViewsChart = ({ videos, selectedMetric = "views" }: ViewsChartProps
                 boxShadow: "0 4px 12px rgba(0,0,0,0.08)",
                 color: "#1A1A1A",
               }}
-              formatter={(value: number) => [formatYAxis(value), chartLabel]}
+              formatter={(value) => [formatYAxis(value as number), chartLabel]}
             />
             <ReferenceLine
               y={avgValue}

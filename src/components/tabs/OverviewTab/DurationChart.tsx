@@ -101,7 +101,7 @@ export const DurationChart = ({ videos }: DurationChartProps) => {
                 boxShadow: "0 4px 12px rgba(0,0,0,0.08)",
                 color: "#1A1A1A",
               }}
-              formatter={(value: number) => [formatYAxis(value), "Avg Views"]}
+              formatter={(value) => [formatYAxis(value as number), "Avg Views"]}
             />
             <Bar 
               dataKey="avgViews" 

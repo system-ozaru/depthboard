@@ -46,8 +46,8 @@ export default function AnalyticsPage() {
   const totalShares = videos.reduce((sum, v) => sum + v.metrics.shares, 0);
   const totalSaves = videos.reduce((sum, v) => sum + v.metrics.saves, 0);
   
-  // Mock follower count (sum of account followers with some multiplier)
-  const totalFollowers = accounts.reduce((sum, a) => sum + (a.metrics?.followers || 50000), 0);
+  // Mock follower count (sum of account total views as a proxy for reach)
+  const totalFollowers = accounts.reduce((sum, a) => sum + (a.stats?.totalViews || 50000), 0);
   const avgEngagementRate = videos.length > 0
     ? videos.reduce((sum, v) => sum + v.metrics.engagementRate, 0) / videos.length
     : 0;

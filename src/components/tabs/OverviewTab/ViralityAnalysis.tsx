@@ -86,7 +86,7 @@ export const ViralityAnalysis = ({ videos }: ViralityAnalysisProps) => {
                 boxShadow: "0 4px 12px rgba(0,0,0,0.08)",
                 color: "#1A1A1A",
               }}
-              formatter={(value: number) => [value.toLocaleString(), "Videos"]}
+              formatter={(value) => [(value as number).toLocaleString(), "Videos"]}
             />
             <Bar 
               dataKey="count" 
