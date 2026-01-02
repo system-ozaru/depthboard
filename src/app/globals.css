@@ -1,8 +1,50 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  /* Prismo-inspired Light Theme */
+  --background: #FAFAF8;
+  --background-secondary: #F5F5F3;
+  --foreground: #1A1A1A;
+
+  /* Primary - Sage Green */
+  --primary: #1A1A1A;
+  --primary-foreground: #FFFFFF;
+
+  /* Accent - Soft Sage */
+  --accent: #E8F0E8;
+  --accent-dark: #D4E4D4;
+  --accent-foreground: #2D5A2D;
+
+  /* Secondary */
+  --secondary: #F0F0EE;
+  --secondary-foreground: #525252;
+
+  /* Cards */
+  --card: #FFFFFF;
+  --card-hover: #FAFAFA;
+  --card-foreground: #1A1A1A;
+
+  /* Borders */
+  --border: #E5E5E3;
+  --border-light: #EBEBEB;
+
+  /* Muted */
+  --muted: #F5F5F3;
+  --muted-foreground: #737373;
+
+  /* Destructive */
+  --destructive: #DC2626;
+  --destructive-foreground: #FFFFFF;
+
+  /* Success */
+  --success: #16A34A;
+  --success-light: #DCFCE7;
+
+  /* Ring */
+  --ring: #1A1A1A;
+
+  /* Radius */
+  --radius: 0.75rem;
 }
 
 @theme inline {
@@ -12,15 +54,33 @@
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+* {
+  border-color: var(--border);
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--background);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--muted-foreground);
 }
